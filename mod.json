@@ -1,0 +1,34 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "*"
+	},
+	"id": "user.phone-editor-tools",
+	"name": "Phone Editor Tools",
+	"version": "v1.0.0",
+	"developer": "user",
+	"description": "Панель инструментов редактора для телефона: поворот, отражение, сдвиг, группы, копирование и т.д.",
+	"settings": {
+		"move-step": {
+			"name": "Шаг сдвига (px)",
+			"type": "float",
+			"default": 7.5,
+			"min": 0.1,
+			"max": 300
+		},
+		"group-id": {
+			"name": "ID группы",
+			"type": "int",
+			"default": 1,
+			"min": 1,
+			"max": 9999
+		},
+		"panel-opacity": {
+			"name": "Прозрачность панели",
+			"type": "int",
+			"default": 200,
+			"min": 30,
+			"max": 255
+		}
+	}
+}
